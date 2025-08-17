@@ -1,0 +1,17 @@
+@font-face {
+  font-family: 'Poppins';
+  src: url('../src/fonts/Poppins-Regular.ttf');
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.weather-icon{
+  @apply h-24 w-24 cursor-pointer m-10;
+}
+
+.weather-data-col{
+  @apply flex items-center gap-2 font-poppins
+}
+
